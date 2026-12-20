@@ -35,32 +35,15 @@ Behind the scenes the app:
 
 Other features: image preview and manual selection, English/Italian interface (English by default), and automatic detection of your Steam folder and user.
 
-## 2. Installation
 
-### Option A: download the ready-to-use `.exe` (recommended, Windows)
+## 2. How to use it, step by step
 
-No Python and no extra software are needed.
+**Before you start:** you need a free SteamGridDB API key.
 
-1. Open this GitHub repository and go into the **`dist`** folder.
-2. Click on **`Steam Game Adder.exe`**.
-3. Click the **Download raw file** button (the ⬇ icon at the top right of the file page) and save it anywhere on your PC, for example on the Desktop.
-4. Double-click the file to start the app. That's it: there is nothing to install.
+- Go to <https://www.steamgriddb.com/profile/preferences/api> and sign in with your Steam account.
+- Copy your API key. (The app has a link to this page too.)
 
-> **Windows SmartScreen / antivirus warnings:** since the app is not digitally signed, Windows may show *"Windows protected your PC"*. Click **More info → Run anyway**. Some antivirus programs also flag this kind of executable as suspicious: it is a common false positive; add the file to your exceptions if needed. If you prefer, you can read the source code and run or build it yourself (Option B).
-
-### Option B: run from source or build it yourself (advanced)
-
-1. Install **Python 3.8 or newer** from [python.org](https://www.python.org/downloads/) (on Windows tick **"Add Python to PATH"**; on Linux you may also need `sudo apt install python3-tk`).
-2. Install the dependencies: `pip install vdf pillow` (on Windows, if `pip` is not recognized, use `py -m pip install vdf pillow`).
-3. Run the script: `python steam_game_adder.py`
-4. *(Optional)* To build your own `.exe`, put `steam_game_adder.py`, `build_exe.py` and `build_exe.bat` in the same folder and double-click **`build_exe.bat`**. The result will be in `dist\Steam Game Adder.exe`.
-
-### Get your free SteamGridDB API key
-
-1. Go to <https://www.steamgriddb.com/profile/preferences/api> and sign in with your Steam account.
-2. Copy your API key. (The app has a link to this page too.)
-
-## 3. How to use it, step by step
+**Steps:**
 
 1. **Close Steam completely** (also from the system tray). If Steam is open it will overwrite the changes.
 2. Double-click `Steam Game Adder.exe` to start the app. Choose your language from the menu at the top right if you wish (English is the default).
@@ -112,32 +95,15 @@ Dietro le quinte l'app:
 
 Altre funzioni: anteprima e scelta manuale delle immagini, interfaccia in inglese/italiano (inglese predefinito), rilevamento automatico della cartella Steam e dell'utente.
 
-## 2. Installazione
 
-### Opzione A: scaricare l'`.exe` pronto all'uso (consigliata, Windows)
+## 2. Come usarla, passo per passo
 
-Non servono Python né altri programmi.
+**Prima di iniziare:** ti serve una API key gratuita di SteamGridDB.
 
-1. Apri questa repository GitHub ed entra nella cartella **`dist`**.
-2. Clicca su **`Steam Game Adder.exe`**.
-3. Clicca il pulsante **Download raw file** (l'icona ⬇ in alto a destra nella pagina del file) e salvalo dove vuoi sul PC, ad esempio sul Desktop.
-4. Fai doppio clic sul file per avviare l'app. Fine: non c'è nulla da installare.
+- Vai su <https://www.steamgriddb.com/profile/preferences/api> e accedi con il tuo account Steam.
+- Copia la tua API key. (Nell'app c'è anche un link a questa pagina.)
 
-> **Avvisi di Windows SmartScreen / antivirus:** poiché l'app non è firmata digitalmente, Windows può mostrare *"Windows ha protetto il PC"*. Clicca **Ulteriori informazioni → Esegui comunque**. Alcuni antivirus segnalano questo tipo di eseguibile come sospetto: è un falso positivo comune; se serve, aggiungi il file alle eccezioni. Se preferisci, puoi leggere il codice sorgente ed eseguirlo o compilarlo tu stesso (Opzione B).
-
-### Opzione B: eseguire dal sorgente o compilarlo da soli (avanzata)
-
-1. Installa **Python 3.8 o successivo** da [python.org](https://www.python.org/downloads/) (su Windows spunta **"Add Python to PATH"**; su Linux potrebbe servire anche `sudo apt install python3-tk`).
-2. Installa le dipendenze: `pip install vdf pillow` (su Windows, se `pip` non viene riconosciuto, usa `py -m pip install vdf pillow`).
-3. Avvia lo script: `python steam_game_adder.py`
-4. *(Facoltativo)* Per creare un tuo `.exe`, metti `steam_game_adder.py`, `build_exe.py` e `build_exe.bat` nella stessa cartella e fai doppio clic su **`build_exe.bat`**. Il risultato sarà in `dist\Steam Game Adder.exe`.
-
-### Ottenere la API key gratuita di SteamGridDB
-
-1. Vai su <https://www.steamgriddb.com/profile/preferences/api> e accedi con il tuo account Steam.
-2. Copia la tua API key. (Nell'app c'è anche un link a questa pagina.)
-
-## 3. Come usarla, passo per passo
+**Passaggi:**
 
 1. **Chiudi completamente Steam** (anche dalla barra di sistema). Se è aperto, sovrascriverà le modifiche.
 2. Avvia l'app con un doppio clic su `Steam Game Adder.exe`. Se vuoi, scegli la lingua dal menu in alto a destra (l'inglese è predefinito).
