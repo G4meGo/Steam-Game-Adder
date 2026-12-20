@@ -1,0 +1,3 @@
+*.py linguist-detectable
+*.html linguist-vendored
+*.tex linguist-vendored
